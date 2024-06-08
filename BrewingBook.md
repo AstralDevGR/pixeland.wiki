@@ -23,7 +23,7 @@ A barrel is needed for aging.
 
 Minecraft Barrel | 6 Slots
 
-![image](https://github.com/AstralDevGR/pixeland/assets/172120961/0e6ffe83-d823-43d6-a70b-c01e1e8e993c)
+![image](https://github.com/AstralDevGR/pixeland/assets/172120961/d4266095-b065-47a6-9632-58b5f922d228)
 
 
 
@@ -36,9 +36,8 @@ Use 8 wooden stairs to build a barrel shape.
 Place a Sign on the lower right side and write "Barrel" in the upper Line:
 
 
-![](https://camo.githubusercontent.com/9788dbdd8e96f04a5cd63dabd556efc640816806a0fe38b8c131ed0506e20983/68747470733a2f2f696d6775722e636f6d2f4d73706c356e362e706e67)
+![image](https://github.com/AstralDevGR/pixeland/assets/172120961/0b300e27-a588-43e2-8495-9d1e29dbb265)
 
-![image](https://github.com/AstralDevGR/pixeland/assets/172120961/123f1d16-5154-4011-8c9f-c7025f65d2bd)
 
 Message "Barrel created" should appear.
 
