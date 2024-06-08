@@ -1,1 +1,1 @@
-Welcome to the pixeland wiki!
+**JUST BROWSE THE OTHER CHANNELS NOTHING HERE**
