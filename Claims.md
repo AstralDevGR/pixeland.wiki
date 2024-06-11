@@ -1,7 +1,9 @@
 To claim land use /c claim this will claim a chunk for you 
 
 After than you need to make a generator by place items in the exact position as the image below in a chest
+
 ![image](https://github.com/AstralDevGR/pixeland/assets/172120961/9737fde6-220f-4124-9ac3-cbc27b77c02f)
+
 For the claim you will need fuel 
 
 Things that can be used as fuel are the below:
