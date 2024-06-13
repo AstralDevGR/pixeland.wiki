@@ -1,3 +1,3 @@
 **UPDATES FOR THE SMP**
 
-Nothing here 
+Fixed drugs translating always to german into english
