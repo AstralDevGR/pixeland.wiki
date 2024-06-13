@@ -1,4 +1,4 @@
-### The Legends of Gemoria: A Minecraft SMP Lore
+### The Legends of Gemoria | PixelandSMP
 
 ---
 
